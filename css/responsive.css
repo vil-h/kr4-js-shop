@@ -129,3 +129,8 @@ body { overflow-wrap: anywhere; }
 .cart-link:hover, .cart-link[aria-current="page"] { background: #d4dfcc; border-color: var(--color-primary); }
 .cart-count { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 26px; padding: 0 6px; border-radius: 50%; background: var(--color-primary); color: white; font-size: 12px; font-weight: 700; }
 .mobile-menu__links .cart-link { justify-self: start; margin-top: 8px; }
+
+.shop-status { position: fixed; right: 16px; bottom: 16px; z-index: 40; width: max-content; max-width: min(340px, calc(100vw - 32px)); margin: 0; min-height: 0; padding: 12px 16px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-paper); color: var(--color-primary-dark); box-shadow: 0 4px 18px rgb(0 0 0 / 12%); opacity: 0; pointer-events: none; transition: opacity .2s; }
+.shop-status.is-visible { opacity: 1; }
+.flying-product { position: fixed; width: 48px; height: 48px; object-fit: contain; z-index: 50; pointer-events: none; font-size: 10px; overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .shop-status { transition: none; } }
