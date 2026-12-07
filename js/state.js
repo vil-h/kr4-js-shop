@@ -1,3 +1,4 @@
+const MAX_QUANTITY = 99;
 const categoryNames = {
   text: "Текст",
   code: "Код",
@@ -23,7 +24,7 @@ let cart = Array.isArray(savedCart)
           findProduct(x.id)?.isAvailable &&
           Number.isInteger(x.qty) &&
           x.qty > 0 &&
-          x.qty <= 99,
+          x.qty <= MAX_QUANTITY,
       )
       .filter((x, i, a) => a.findIndex((y) => y.id === x.id) === i)
   : [];
@@ -129,8 +130,9 @@ function add(id, buy) {
   const p = findProduct(id);
   if (!p?.isAvailable) return;
   const row = cart.find((x) => x.id === id);
-  if (row && row.qty >= 99) {
-    announce("Максимум 99 единиц товара.");
+  if (row && row.qty >= MAX_QUANTITY) {
+    purchaseCleanup();
+    announce(`Максимум ${MAX_QUANTITY} единиц каждого товара.`);
     return;
   }
   if (row) row.qty++;

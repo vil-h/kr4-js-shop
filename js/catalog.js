@@ -43,7 +43,7 @@ const detail = document.querySelector("#product-detail");
 if (detail) {
   const p = findProduct(new URLSearchParams(location.search).get("id"));
   if (p) {
-    detail.append(card(p));
+    detail.append(card(p), el("p", `Максимум ${MAX_QUANTITY} единиц каждого товара. Количество можно изменить в корзине.`));
     const table = el("table", undefined, "specs");
     table.append(el("caption", "Характеристики " + p.title));
     for (const [k, v] of [
