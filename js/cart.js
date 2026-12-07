@@ -13,6 +13,7 @@ function renderCart() {
   for (const row of cart) {
     const p = findProduct(row.id);
     const box = el("section", undefined, "cart-row");
+    const amount = el("strong", money(p.price * row.qty));
     const input = el("input");
     input.type = "number";
     input.min = 1;
@@ -28,7 +29,10 @@ function renderCart() {
       }
       row.qty = qty;
       save();
-      renderCart();
+      input.value = row.qty;
+      increase.disabled = row.qty >= MAX_QUANTITY;
+      amount.textContent = money(p.price * row.qty);
+      renderTotals();
     });
     const quantity = el("div", undefined, "cart-quantity");
     const hint = el("small", `От 1 до ${MAX_QUANTITY}`);
@@ -41,7 +45,10 @@ function renderCart() {
       }
       row.qty++;
       save();
-      renderCart();
+      input.value = row.qty;
+      increase.disabled = row.qty >= MAX_QUANTITY;
+      amount.textContent = money(p.price * row.qty);
+      renderTotals();
     });
     increase.disabled = row.qty >= MAX_QUANTITY;
     increase.setAttribute("aria-label", "Увеличить количество " + p.title);
@@ -49,7 +56,7 @@ function renderCart() {
     box.append(
       el("h2", p.title),
       quantity,
-      el("strong", money(p.price * row.qty)),
+      amount,
       button("Удалить " + p.title, () => {
         cart = cart.filter((x) => x.id !== row.id);
         save();
@@ -60,10 +67,13 @@ function renderCart() {
   }
   if (!cart.length)
     root.append(el("p", "Корзина пуста. Выберите товары в каталоге."));
+  renderTotals();
+}
+function renderTotals() {
   const t = totals();
   const total = document.querySelector("#total");
   total.replaceChildren();
-  for (const [label, amount] of [["До скидки", t.subtotal], ["Скидка (10%)", t.reduction], ["Итого", t.total]]) {
+  for (const [label, amount] of [["До скидки", t.subtotal], [discount ? "Скидка (10%)" : "Скидка", t.reduction], ["Итого", t.total]]) {
     total.append(el("dt", label), el("dd", money(amount)));
   }
   document.querySelector("#cancel-promo").disabled = !discount;

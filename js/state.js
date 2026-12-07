@@ -82,7 +82,8 @@ function purchaseFeedback(p, buy) {
       ], { duration: 600 }));
       const visual = buy.closest(".product-card").querySelector(".product-card__visual");
       const source = visual.firstElementChild;
-      const start = source.getBoundingClientRect();
+      let start = source.getBoundingClientRect();
+      if (start.bottom <= 0 || start.top >= innerHeight) start = buy.getBoundingClientRect();
       const end = target.getBoundingClientRect();
       if (start.bottom > 0 && start.top < innerHeight) {
         copy = source.cloneNode(true);
