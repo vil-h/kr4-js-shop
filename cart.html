@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Корзина — Нейробазар</title>
+<meta name="description" content="Шесть реальных нейросетей с описаниями возможностей, ограничений и учебными ценами.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="index.html">нейро<span>базар</span>
+<span class="site-header__note">учебный магазин / КР №4</span>
+</a>
+<nav class="site-nav" aria-label="Основная навигация">
+<a class="site-nav__link" href="index.html">Главная</a>
+<a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a>
+<a class="site-nav__link" href="order.html">Заявка</a>
+<a class="site-nav__link" href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина (<span data-count>0</span>)</a>
+</nav>
+<details class="mobile-menu"><summary>Меню</summary><nav class="mobile-menu__links" aria-label="Мобильная навигация">
+<a href="index.html">Главная</a>
+<a href="catalog.html" aria-current="page">Каталог</a>
+<a href="order.html">Заявка</a>
+<a href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина (<span data-count>0</span>)</a>
+</nav></details>
+<a class="button button--small" href="catalog.html">Выбрать нейросеть →</a>
+</div>
+</header>
+<main class="container" id="main"><section class="page-intro"><h1>Ваша корзина</h1></section><div id="cart"></div><form id="promo"><label for="promo-code">Учебный промокод</label><input id="promo-code" name="code"><button class="button">Применить</button><button type="button" id="cancel-promo">Отменить скидку</button><p id="promo-status" role="status"></p></form><p id="total" aria-live="polite"></p><button id="clear-cart" class="button">Очистить корзину</button><a class="button" id="checkout" href="order.html">Оформить заявку</a></main>
+<footer class="site-footer">
+<div class="container">
+<div class="site-footer__row">
+<a class="site-header__logo" href="index.html">нейробазар</a>
+<a href="index.html#advantages">Наш подход</a>
+<a href="contacts.html">Связаться</a>
+<a href="#top">Наверх ↑</a>
+</div>
+<p>Учебный проект, 2026. Все цены вымышленные и указаны в казахстанских тенге (₸). Продажи, оплата и передача данных не осуществляются. Мы не связаны с владельцами сервисов; названия и логотипы принадлежат их правообладателям.</p>
+</div>
+</footer>
+</body>
+</html>

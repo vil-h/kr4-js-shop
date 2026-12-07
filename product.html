@@ -3,310 +3,38 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>О нейросетях — Нейробазар</title>
-<meta name="description" content="Возможности и ограничения нейросетей, таблицы характеристик и учебные цены.">
+<title>Товар — Нейробазар</title>
+<meta name="description" content="Шесть реальных нейросетей с описаниями возможностей, ограничений и учебными ценами.">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/responsive.css">
-<script src="js/main.js" defer>
-</script>
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">К содержимому</a>
 <header class="site-header">
 <div class="container site-header__inner">
 <a class="site-header__logo" href="index.html">нейро<span>базар</span>
-<span class="site-header__note">учебный магазин / КР №3</span>
+<span class="site-header__note">учебный магазин / КР №4</span>
 </a>
 <nav class="site-nav" aria-label="Основная навигация">
 <a class="site-nav__link" href="index.html">Главная</a>
-<a class="site-nav__link" href="catalog.html">Каталог</a>
+<a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a>
 <a class="site-nav__link" href="order.html">Заявка</a>
 <a class="site-nav__link" href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина (<span data-count>0</span>)</a>
 </nav>
 <details class="mobile-menu"><summary>Меню</summary><nav class="mobile-menu__links" aria-label="Мобильная навигация">
 <a href="index.html">Главная</a>
-<a href="catalog.html">Каталог</a>
+<a href="catalog.html" aria-current="page">Каталог</a>
 <a href="order.html">Заявка</a>
 <a href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина (<span data-count>0</span>)</a>
 </nav></details>
 <a class="button button--small" href="catalog.html">Выбрать нейросеть →</a>
 </div>
 </header>
-<main class="container" id="main">
-<nav class="breadcrumbs" aria-label="Хлебные крошки">
-<a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / О нейросетях</nav>
-<h1>Помощники поближе</h1>
-<p>Сравните возможности. Цены и условия ниже — часть учебного макета.</p>
-<section class="product-detail" id="chatgpt-details">
-<div class="product-detail__image">
-<img src="images/chatgpt.svg" srcset="images/chatgpt.svg 160w" sizes="(max-width: 899px) 95px, 150px" alt="Логотип ChatGPT" width="160" height="160" loading="lazy">
-</div>
-<div>
-<p class="eyebrow">Текст и задачи</p>
-<h2>ChatGPT</h2>
-<p>Помогает писать тексты, разбирать код и объяснять сложные темы. Его часто критикуют за уверенные ответы с фактическими ошибками: важную информацию нужно проверять.</p>
-<p class="product-detail__price">6 900 ₸ <small>/ учебный месяц</small>
-</p>
-<div class="hero__actions">
-<a class="button" href="order.html">Оформить заявку →</a>
-<button class="button button--outline" type="button" data-open-dialog>Как работает покупка?</button>
-</div>
-<div class="table-wrapper" role="region" tabindex="0" aria-label="Прокручиваемая таблица характеристик"><table class="specs">
-<caption>Характеристики ChatGPT</caption>
-<thead>
-<tr>
-<th scope="col">Параметр</th>
-<th scope="col">Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Основное назначение</th>
-<td>Текст и задачи</td>
-</tr>
-<tr>
-<th scope="row">Доступ</th>
-<td>Онлайн, через сайт разработчика</td>
-</tr>
-<tr>
-<th scope="row">Период в макете</th>
-<td>Один месяц</td>
-</tr>
-<tr>
-<th scope="row">Ограничения</th>
-<td>Возможны ошибки; возможности зависят от версии и тарифа сервиса</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<section class="product-detail" id="claude-details">
-<div class="product-detail__image">
-<img src="images/claude.svg" srcset="images/claude.svg 160w" sizes="(max-width: 899px) 95px, 150px" alt="Логотип Claude" width="160" height="160" loading="lazy">
-</div>
-<div>
-<p class="eyebrow">Текст и задачи</p>
-<h2>Claude</h2>
-<p>Работает с длинными документами, помогает редактировать текст и писать код. Иногда слишком осторожничает или отказывается от допустимого запроса, а в фактах тоже может ошибаться.</p>
-<p class="product-detail__price">7 500 ₸ <small>/ учебный месяц</small>
-</p>
-<div class="hero__actions">
-<a class="button" href="order.html">Оформить заявку →</a>
-<button class="button button--outline" type="button" data-open-dialog>Как работает покупка?</button>
-</div>
-<div class="table-wrapper" role="region" tabindex="0" aria-label="Прокручиваемая таблица характеристик"><table class="specs">
-<caption>Характеристики Claude</caption>
-<thead>
-<tr>
-<th scope="col">Параметр</th>
-<th scope="col">Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Основное назначение</th>
-<td>Текст и задачи</td>
-</tr>
-<tr>
-<th scope="row">Доступ</th>
-<td>Онлайн, через сайт разработчика</td>
-</tr>
-<tr>
-<th scope="row">Период в макете</th>
-<td>Один месяц</td>
-</tr>
-<tr>
-<th scope="row">Ограничения</th>
-<td>Возможны ошибки; возможности зависят от версии и тарифа сервиса</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<section class="product-detail" id="gemini-details">
-<div class="product-detail__image">
-<img src="images/gemini.svg" srcset="images/gemini.svg 160w" sizes="(max-width: 899px) 95px, 150px" alt="Логотип Gemini" width="160" height="160" loading="lazy">
-</div>
-<div>
-<p class="eyebrow">Текст и задачи</p>
-<h2>Gemini</h2>
-<p>Разбирает текст и изображения, помогает с идеями и поиском объяснений. Качество ответов бывает неровным, особенно в сложных задачах, поэтому результат лучше перепроверять.</p>
-<p class="product-detail__price">6 500 ₸ <small>/ учебный месяц</small>
-</p>
-<div class="hero__actions">
-<a class="button" href="order.html">Оформить заявку →</a>
-<button class="button button--outline" type="button" data-open-dialog>Как работает покупка?</button>
-</div>
-<div class="table-wrapper" role="region" tabindex="0" aria-label="Прокручиваемая таблица характеристик"><table class="specs">
-<caption>Характеристики Gemini</caption>
-<thead>
-<tr>
-<th scope="col">Параметр</th>
-<th scope="col">Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Основное назначение</th>
-<td>Текст и задачи</td>
-</tr>
-<tr>
-<th scope="row">Доступ</th>
-<td>Онлайн, через сайт разработчика</td>
-</tr>
-<tr>
-<th scope="row">Период в макете</th>
-<td>Один месяц</td>
-</tr>
-<tr>
-<th scope="row">Ограничения</th>
-<td>Возможны ошибки; возможности зависят от версии и тарифа сервиса</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<section class="product-detail" id="midjourney-details">
-<div class="product-detail__image">
-<img src="images/midjourney.svg" srcset="images/midjourney.svg 160w" sizes="(max-width: 899px) 95px, 150px" alt="Логотип Midjourney" width="160" height="160" loading="lazy">
-</div>
-<div>
-<p class="eyebrow">Изображения</p>
-<h2>Midjourney</h2>
-<p>Создаёт изображения по текстовому описанию и помогает искать визуальные идеи. Точное соблюдение деталей и повторение одного персонажа могут потребовать нескольких попыток.</p>
-<p class="product-detail__price">9 900 ₸ <small>/ учебный месяц</small>
-</p>
-<div class="hero__actions">
-<a class="button" href="order.html">Оформить заявку →</a>
-<button class="button button--outline" type="button" data-open-dialog>Как работает покупка?</button>
-</div>
-<div class="table-wrapper" role="region" tabindex="0" aria-label="Прокручиваемая таблица характеристик"><table class="specs">
-<caption>Характеристики Midjourney</caption>
-<thead>
-<tr>
-<th scope="col">Параметр</th>
-<th scope="col">Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Основное назначение</th>
-<td>Изображения</td>
-</tr>
-<tr>
-<th scope="row">Доступ</th>
-<td>Онлайн, через сайт разработчика</td>
-</tr>
-<tr>
-<th scope="row">Период в макете</th>
-<td>Один месяц</td>
-</tr>
-<tr>
-<th scope="row">Ограничения</th>
-<td>Возможны ошибки; возможности зависят от версии и тарифа сервиса</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<section class="product-detail" id="perplexity-details">
-<div class="product-detail__image">
-<img src="images/perplexity.svg" srcset="images/perplexity.svg 160w" sizes="(max-width: 899px) 95px, 150px" alt="Логотип Perplexity" width="160" height="160" loading="lazy">
-</div>
-<div>
-<p class="eyebrow">Поиск</p>
-<h2>Perplexity</h2>
-<p>Ищет информацию в интернете и показывает ссылки на источники. Ссылка не гарантирует правильный вывод: сервис иногда неверно пересказывает найденный материал.</p>
-<p class="product-detail__price">5 900 ₸ <small>/ учебный месяц</small>
-</p>
-<div class="hero__actions">
-<a class="button" href="order.html">Оформить заявку →</a>
-<button class="button button--outline" type="button" data-open-dialog>Как работает покупка?</button>
-</div>
-<div class="table-wrapper" role="region" tabindex="0" aria-label="Прокручиваемая таблица характеристик"><table class="specs">
-<caption>Характеристики Perplexity</caption>
-<thead>
-<tr>
-<th scope="col">Параметр</th>
-<th scope="col">Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Основное назначение</th>
-<td>Поиск</td>
-</tr>
-<tr>
-<th scope="row">Доступ</th>
-<td>Онлайн, через сайт разработчика</td>
-</tr>
-<tr>
-<th scope="row">Период в макете</th>
-<td>Один месяц</td>
-</tr>
-<tr>
-<th scope="row">Ограничения</th>
-<td>Возможны ошибки; возможности зависят от версии и тарифа сервиса</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<section class="product-detail" id="copilot-details">
-<div class="product-detail__image">
-<img src="images/copilot.svg" srcset="images/copilot.svg 160w" sizes="(max-width: 899px) 95px, 150px" alt="Логотип GitHub Copilot" width="160" height="160" loading="lazy">
-</div>
-<div>
-<p class="eyebrow">Код</p>
-<h2>GitHub Copilot</h2>
-<p>Предлагает код прямо в редакторе и помогает с типовыми задачами. Его подсказки могут содержать ошибки и небезопасные решения, поэтому код нужно читать и тестировать.</p>
-<p class="product-detail__price">4 900 ₸ <small>/ учебный месяц</small>
-</p>
-<div class="hero__actions">
-<a class="button" href="order.html">Оформить заявку →</a>
-<button class="button button--outline" type="button" data-open-dialog>Как работает покупка?</button>
-</div>
-<div class="table-wrapper" role="region" tabindex="0" aria-label="Прокручиваемая таблица характеристик"><table class="specs">
-<caption>Характеристики GitHub Copilot</caption>
-<thead>
-<tr>
-<th scope="col">Параметр</th>
-<th scope="col">Значение</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<th scope="row">Основное назначение</th>
-<td>Код</td>
-</tr>
-<tr>
-<th scope="row">Доступ</th>
-<td>Онлайн, через сайт разработчика</td>
-</tr>
-<tr>
-<th scope="row">Период в макете</th>
-<td>Один месяц</td>
-</tr>
-<tr>
-<th scope="row">Ограничения</th>
-<td>Возможны ошибки; возможности зависят от версии и тарифа сервиса</td>
-</tr>
-</tbody>
-</table></div>
-</div>
-</section>
-<dialog class="modal" aria-labelledby="modal-title">
-<div class="modal__body">
-<p class="eyebrow">УЧЕБНЫЙ СЦЕНАРИЙ</p>
-<h2 id="modal-title">Покупка без покупки</h2>
-<p>Вы выбираете нейросеть и заполняете форму. Данные никуда не отправляются, подписка не оформляется и деньги не списываются.</p>
-<p>Для настоящего доступа обратитесь к разработчику сервиса.</p>
-<form method="dialog">
-<button class="button">Понятно, закрыть</button>
-</form>
-</div>
-</dialog>
-</main>
+<main class="container" id="main"><section class="page-intro"><h1>Помощник поближе</h1></section><div id="product-detail"></div></main>
 <footer class="site-footer">
 <div class="container">
 <div class="site-footer__row">

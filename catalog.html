@@ -7,170 +7,35 @@
 <meta name="description" content="Шесть реальных нейросетей с описаниями возможностей, ограничений и учебными ценами.">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/responsive.css">
-<script src="js/main.js" defer>
-</script>
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">К содержимому</a>
 <header class="site-header">
 <div class="container site-header__inner">
 <a class="site-header__logo" href="index.html">нейро<span>базар</span>
-<span class="site-header__note">учебный магазин / КР №3</span>
+<span class="site-header__note">учебный магазин / КР №4</span>
 </a>
 <nav class="site-nav" aria-label="Основная навигация">
 <a class="site-nav__link" href="index.html">Главная</a>
 <a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a>
 <a class="site-nav__link" href="order.html">Заявка</a>
 <a class="site-nav__link" href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина (<span data-count>0</span>)</a>
 </nav>
 <details class="mobile-menu"><summary>Меню</summary><nav class="mobile-menu__links" aria-label="Мобильная навигация">
 <a href="index.html">Главная</a>
 <a href="catalog.html" aria-current="page">Каталог</a>
 <a href="order.html">Заявка</a>
 <a href="contacts.html">Контакты</a>
+<a href="cart.html">Корзина (<span data-count>0</span>)</a>
 </nav></details>
 <a class="button button--small" href="catalog.html">Выбрать нейросеть →</a>
 </div>
 </header>
-<main class="container" id="main">
-<section class="page-intro">
-<p class="eyebrow">НЕЙРОСЕТИ ДЛЯ ПОВСЕДНЕВНЫХ ЗАДАЧ</p>
-<h1>Кому делегируем?</h1>
-<p>Шесть инструментов, разные задачи. Выберите своего помощника.</p>
-</section>
-<div class="catalog-layout">
-<aside class="filters">
-<h2>По задаче</h2>
-<nav aria-label="Категории каталога">
-<a href="#chatgpt">Текст и задачи →</a>
-<a href="#midjourney">Изображения →</a>
-<a href="#perplexity">Поиск →</a>
-<a href="#copilot">Код →</a>
-</nav>
-<fieldset disabled>
-<legend>Фильтры · макет</legend>
-<label for="budget">Бюджет на месяц</label>
-<select id="budget" name="budget">
-<option>Любой бюджет</option>
-<option>До 7 000 ₸</option>
-</select>
-<label>
-<input type="checkbox" name="trial"> С пробным доступом</label>
-<button class="button" disabled>Применить</button>
-</fieldset>
-<p>Фильтрация появится в следующей работе. Сейчас используйте ссылки категорий.</p>
-</aside>
-<div>
-<section class="catalog-section" aria-labelledby="catalog-products-heading">
-<h2 id="catalog-products-heading">Все нейросети</h2>
-<div class="product-grid product-grid--catalog">
-<article class="product-card" id="chatgpt">
-<div class="product-card__visual">
-<img src="images/chatgpt.svg" srcset="images/chatgpt.svg 72w" sizes="(max-width: 599px) 64px, 72px" alt="Логотип ChatGPT" width="72" height="72" loading="lazy">
-<span class="product-card__badge">Текст и задачи</span>
-</div>
-<div class="product-card__body">
-<h3>ChatGPT</h3>
-<p>Помогает писать тексты, разбирать код и объяснять сложные темы. Его часто критикуют за уверенные ответы с фактическими ошибками: важную информацию нужно проверять.</p>
-<div class="product-card__bottom">
-<div>
-<strong>6 900 ₸</strong>
-<span class="product-card__period">учебный месяц</span>
-</div>
-<a class="product-card__link" href="product.html#chatgpt-details" aria-label="Подробнее о ChatGPT">Подробнее →</a>
-</div>
-</div>
-</article>
-<article class="product-card" id="claude">
-<div class="product-card__visual">
-<img src="images/claude.svg" srcset="images/claude.svg 72w" sizes="(max-width: 599px) 64px, 72px" alt="Логотип Claude" width="72" height="72" loading="lazy">
-<span class="product-card__badge">Текст и задачи</span>
-</div>
-<div class="product-card__body">
-<h3>Claude</h3>
-<p>Работает с длинными документами, помогает редактировать текст и писать код. Иногда слишком осторожничает или отказывается от допустимого запроса, а в фактах тоже может ошибаться.</p>
-<div class="product-card__bottom">
-<div>
-<strong>7 500 ₸</strong>
-<span class="product-card__period">учебный месяц</span>
-</div>
-<a class="product-card__link" href="product.html#claude-details" aria-label="Подробнее о Claude">Подробнее →</a>
-</div>
-</div>
-</article>
-<article class="product-card" id="gemini">
-<div class="product-card__visual">
-<img src="images/gemini.svg" srcset="images/gemini.svg 72w" sizes="(max-width: 599px) 64px, 72px" alt="Логотип Gemini" width="72" height="72" loading="lazy">
-<span class="product-card__badge">Текст и задачи</span>
-</div>
-<div class="product-card__body">
-<h3>Gemini</h3>
-<p>Разбирает текст и изображения, помогает с идеями и поиском объяснений. Качество ответов бывает неровным, особенно в сложных задачах, поэтому результат лучше перепроверять.</p>
-<div class="product-card__bottom">
-<div>
-<strong>6 500 ₸</strong>
-<span class="product-card__period">учебный месяц</span>
-</div>
-<a class="product-card__link" href="product.html#gemini-details" aria-label="Подробнее о Gemini">Подробнее →</a>
-</div>
-</div>
-</article>
-<article class="product-card" id="midjourney">
-<div class="product-card__visual">
-<img src="images/midjourney.svg" srcset="images/midjourney.svg 72w" sizes="(max-width: 599px) 64px, 72px" alt="Логотип Midjourney" width="72" height="72" loading="lazy">
-<span class="product-card__badge">Изображения</span>
-</div>
-<div class="product-card__body">
-<h3>Midjourney</h3>
-<p>Создаёт изображения по текстовому описанию и помогает искать визуальные идеи. Точное соблюдение деталей и повторение одного персонажа могут потребовать нескольких попыток.</p>
-<div class="product-card__bottom">
-<div>
-<strong>9 900 ₸</strong>
-<span class="product-card__period">учебный месяц</span>
-</div>
-<a class="product-card__link" href="product.html#midjourney-details" aria-label="Подробнее о Midjourney">Подробнее →</a>
-</div>
-</div>
-</article>
-<article class="product-card" id="perplexity">
-<div class="product-card__visual">
-<img src="images/perplexity.svg" srcset="images/perplexity.svg 72w" sizes="(max-width: 599px) 64px, 72px" alt="Логотип Perplexity" width="72" height="72" loading="lazy">
-<span class="product-card__badge">Поиск</span>
-</div>
-<div class="product-card__body">
-<h3>Perplexity</h3>
-<p>Ищет информацию в интернете и показывает ссылки на источники. Ссылка не гарантирует правильный вывод: сервис иногда неверно пересказывает найденный материал.</p>
-<div class="product-card__bottom">
-<div>
-<strong>5 900 ₸</strong>
-<span class="product-card__period">учебный месяц</span>
-</div>
-<a class="product-card__link" href="product.html#perplexity-details" aria-label="Подробнее о Perplexity">Подробнее →</a>
-</div>
-</div>
-</article>
-<article class="product-card" id="copilot">
-<div class="product-card__visual">
-<img src="images/copilot.svg" srcset="images/copilot.svg 72w" sizes="(max-width: 599px) 64px, 72px" alt="Логотип GitHub Copilot" width="72" height="72" loading="lazy">
-<span class="product-card__badge">Код</span>
-</div>
-<div class="product-card__body">
-<h3>GitHub Copilot</h3>
-<p>Предлагает код прямо в редакторе и помогает с типовыми задачами. Его подсказки могут содержать ошибки и небезопасные решения, поэтому код нужно читать и тестировать.</p>
-<div class="product-card__bottom">
-<div>
-<strong>4 900 ₸</strong>
-<span class="product-card__period">учебный месяц</span>
-</div>
-<a class="product-card__link" href="product.html#copilot-details" aria-label="Подробнее о GitHub Copilot">Подробнее →</a>
-</div>
-</div>
-</article>
-</div>
-</section>
-</div>
-</div>
-</main>
+<main class="container" id="main"><section class="page-intro"><h1>Кому делегируем?</h1><p>Десять инструментов для ваших задач. Цены и рейтинги учебные.</p></section>
+<form id="filters" class="filters"><label>Поиск <input name="search" type="search"></label><label>Категория <select name="category"><option value="">Все</option><option value="text">Текст</option><option value="code">Код</option><option value="image">Изображения</option><option value="search">Поиск</option></select></label><label>Сортировка <select name="sort"><option value="">По умолчанию</option><option value="asc">Цена по возрастанию</option><option value="desc">Цена по убыванию</option><option value="name">Название</option></select></label><label><input name="available" type="checkbox"> Только в наличии</label><label><input name="favorites" type="checkbox"> Только избранное</label><button type="reset" class="button">Сбросить</button></form><p id="found" role="status"></p><div id="catalog" class="product-grid"></div></main>
 <footer class="site-footer">
 <div class="container">
 <div class="site-footer__row">
